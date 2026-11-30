@@ -23,7 +23,7 @@ build\Release\rotd.exe --port 8080
 Następnie otwórz http://localhost:8080. Opcje: `rotd --help`.
 
 ## Własne reele
-`data/reels.json` to tylko przykłady.
+`data/reels.json` to tylko przykłady a nie api Instagrama.
 
 ## Jak działa wybór
 Reele z danym hashtagiem są sortowane po liczbie komentarzy, a z 5 najlepszych wybierany jest jeden
